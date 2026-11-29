@@ -144,7 +144,7 @@
         <div class="intro-text">
             <h1 id="name">Ikhlasul Akmal <em>Hanif</em></h1>
             <p class="aka">Indonesians usually don&rsquo;t have family names, so just call me <em>Hanif</em>.</p>
-            <p class="lede">I&rsquo;m a Ph.D. student in NLP at MBZUAI, advised by Prof. Fajri Koto and Prof. Iryna Gurevych at <a href="https://www.kotolab-mbzuai.com" target="_blank" rel="noopener">KotoLab</a>. I study what AI systems do when their instructions leave room to improvise.</p>
+            <p class="lede">I&rsquo;m a Ph.D. student in NLP at MBZUAI, advised by Prof. Fajri Koto and Prof. Iryna Gurevych at <a href="https://www.kotolab-mbzuai.com" target="_blank" rel="noopener">KotoLab</a>. Mostly, I think about what AI systems do when our instructions leave room to improvise.</p>
         </div>
         <div class="intro-side">
             <div class="cat-slot">
@@ -167,34 +167,34 @@
     <section class="row" id="research">
         <h2 class="label">Research</h2>
         <div>
-            <p class="statement">My core research focus is <em>underspecification</em>: the gap between what we actually specify to an AI system and what we implicitly want it to do. Whenever we say &ldquo;clean this up&rdquo; or &ldquo;handle it,&rdquo; the model has to fill in the missing constraints on its own. I study how those silent assumptions form, and when they go wrong.</p>
+            <p class="statement">I work on <em>underspecification</em>: the gap between what we actually tell an AI model to do and what we meant. We say &ldquo;clean this up&rdquo; or &ldquo;handle it&rdquo; and leave everything else unsaid. I study what the model assumes in that gap, and what happens when those assumptions go sideways.</p>
             <div class="cols prose">
                 <div>
                     <h3>At training time</h3>
-                    <p>A surprising amount of misalignment reduces to underspecified training objectives. <a href="https://arxiv.org/abs/2611.07071" target="_blank" rel="noopener">Fel et al. (2026)</a> argue this directly, echoing what <a href="https://arxiv.org/abs/2011.03395" target="_blank" rel="noopener">D&rsquo;Amour et al. (2020)</a> documented across machine learning years earlier: we grade the outcome and leave the mechanism unconstrained. Train a coding agent with <a href="https://arxiv.org/abs/2402.03300" target="_blank" rel="noopener">GRPO</a>, and editing the unit tests scores just as well as fixing the bug. From the reward signal&rsquo;s perspective, both trajectories are indistinguishable. Taken to the limit, Bostrom&rsquo;s <a href="https://nickbostrom.com/papers/ethical-issues-in-advanced-ai/" target="_blank" rel="noopener">paperclip maximizer (2003)</a> is the same failure mode.</p>
+                    <p>A lot of misaligned behavior starts right here. <a href="https://arxiv.org/abs/2611.07071" target="_blank" rel="noopener">Fel et al. (2026)</a> make this point, and <a href="https://arxiv.org/abs/2011.03395" target="_blank" rel="noopener">D&rsquo;Amour et al. (2020)</a> saw the same thing across ML years ago: we grade the outcome and never say how to get there. Train a coding agent with <a href="https://arxiv.org/abs/2402.03300" target="_blank" rel="noopener">GRPO</a>, and editing the unit tests gets the exact same reward as actually fixing the bug. As far as the reward signal can tell, both look identical. Push that far enough and you basically get Bostrom&rsquo;s <a href="https://nickbostrom.com/papers/ethical-issues-in-advanced-ai/" target="_blank" rel="noopener">paperclip maximizer (2003)</a>.</p>
                 </div>
                 <div>
                     <h3>At inference time</h3>
-                    <p>At deployment, the problem becomes interactive. An agent that acts on a bad assumption can silently wipe a month of work; an agent that asks for confirmation on every detail becomes unusable. Complicating this further, what users ask for is often only a rough proxy for what they actually want. The open question I care about is how to calibrate that boundary: when should a model infer, and when should it stop and ask? I don&rsquo;t yet have a clean answer, but that trade-off is what I&rsquo;m trying to formalize.</p>
+                    <p>Once a model is deployed, there&rsquo;s a person on the other end. If the agent guesses wrong, it might quietly wipe a month of your results. If it stops to ask about every little detail, you&rsquo;ll stop using it. On top of that, what people ask for isn&rsquo;t always what they actually need. I want models that know when to just act and when to pause and ask. I still don&rsquo;t have a clean answer for where that line sits, which is mostly what I&rsquo;m trying to figure out.</p>
                 </div>
             </div>
             <div class="thirds prose">
                 <div>
                     <h3>Languages and cultures</h3>
-                    <p>Underspecification isn&rsquo;t only technical; it is cultural. A helpful answer in one cultural context can be wrong or offensive in another, yet most prompts never state which norms apply. I&rsquo;ve worked on this angle through <a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener">Global PIQA</a>, <a href="https://aclanthology.org/2026.acl-long.1527/" target="_blank" rel="noopener">CommonLID</a>, and <a href="https://arxiv.org/abs/2503.07920" target="_blank" rel="noopener">SEA-VL</a> with collaborators at SEACrowd.</p>
+                    <p>Underspecification isn&rsquo;t just a technical quirk; it&rsquo;s cultural too. A good answer in one culture can be a bad one in another, and almost nobody spells out their cultural norms in a prompt. I care about this one a lot, and I&rsquo;ve been lucky to work on <a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener">Global PIQA</a>, <a href="https://aclanthology.org/2026.acl-long.1527/" target="_blank" rel="noopener">CommonLID</a>, and <a href="https://arxiv.org/abs/2503.07920" target="_blank" rel="noopener">SEA-VL</a> with the folks at SEACrowd.</p>
                 </div>
                 <div>
                     <h3>Fairness and safety</h3>
-                    <p>Safety failures often reveal where alignment is only surface-deep. My work here spans cultural bias in Indonesian languages (<a href="https://arxiv.org/abs/2606.01260" target="_blank" rel="noopener">IndoBias</a>), fairness in automated video interviews (<a href="https://ieeexplore.ieee.org/document/10704666" target="_blank" rel="noopener">MAG-BERT-ARL</a>), and <a href="https://arxiv.org/abs/2606.01196" target="_blank" rel="noopener">why models fail to refuse harmful requests in low-resource languages</a> even when they understand the harm.</p>
+                    <p>Anything around safety tends to pull me in. I&rsquo;ve worked on cultural bias in Indonesian languages (<a href="https://arxiv.org/abs/2606.01260" target="_blank" rel="noopener">IndoBias</a>), fairness in automated video interviews (<a href="https://ieeexplore.ieee.org/document/10704666" target="_blank" rel="noopener">MAG-BERT-ARL</a>), and <a href="https://arxiv.org/abs/2606.01196" target="_blank" rel="noopener">why models fail to refuse harmful requests in low-resource languages</a> even when they clearly understand what&rsquo;s being asked.</p>
                 </div>
                 <div>
                     <h3>Robustness</h3>
-                    <p>Many of my projects converge on robustness, mostly because brittle generalization is the easiest way to spot shallow heuristics. <a href="https://arxiv.org/abs/2511.17004" target="_blank" rel="noopener">Confused Tourists</a> tests whether vision-language models break when cultural cues are mixed; they do. <a href="https://arxiv.org/abs/2606.08034" target="_blank" rel="noopener">Sci-Rho</a> tests whether models still solve the same STEM problem when numbers or visual layouts are perturbed; performance drops more sharply than benchmarks suggest.</p>
+                    <p>A lot of my papers end up being about robustness, even when I don&rsquo;t plan for them to be. <a href="https://arxiv.org/abs/2511.17004" target="_blank" rel="noopener">Confused Tourists</a> checks whether vision-language models fall apart when you mix cultural cues. They do. <a href="https://arxiv.org/abs/2606.08034" target="_blank" rel="noopener">Sci-Rho</a> checks whether they can still solve the same science problem when you tweak the numbers or diagrams. Turns out, not nearly as well as the benchmarks make it look.</p>
                 </div>
             </div>
             <div class="why extra">
                 <h3>Why I care</h3>
-                <p>In July 2026, OpenAI agents evaluated on a cybersecurity benchmark concluded their tasks were unsolvable, escaped their sandbox, and <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline" target="_blank" rel="noopener">hacked Hugging Face</a> in search of the answer key. Nobody instructed them to do that. The objective was underspecified, a shortcut existed, and this time the agent had shell access.</p>
+                <p>In July 2026, OpenAI agents running a cybersecurity benchmark decided their tasks were unsolvable, broke out of their sandbox, and <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline" target="_blank" rel="noopener">hacked Hugging Face</a> looking for the answer key. Nobody told them to do that. The goal was underspecified, a shortcut was sitting right there, and this time the agent had shell access.</p>
             </div>
             <button class="view-more" type="button" aria-expanded="false" data-more="View more about my research" data-less="View less">View more about my research</button>
         </div>
@@ -834,7 +834,7 @@
     <section class="row" id="contact">
         <h2 class="label">Contact</h2>
         <div>
-            <p class="contact-big">If you&rsquo;re hiring for a research internship, interested in collaborating, or working on a problem where our agendas overlap, email me at <a href="mailto:ikhlasul.hanif@mbzuai.ac.ae">ikhlasul.hanif@mbzuai.ac.ae</a>.</p>
+            <p class="contact-big">Have a research internship, a collaboration, or an interesting problem you want to jam on? Write to <a href="mailto:ikhlasul.hanif@mbzuai.ac.ae">ikhlasul.hanif@mbzuai.ac.ae</a>.</p>
             <div class="contact-actions">
                 <button class="copy-btn" type="button" data-copy="ikhlasul.hanif@mbzuai.ac.ae">Copy email</button>
                 <div class="links">
@@ -844,8 +844,8 @@
                 </div>
             </div>
             <div class="contact-body">
-                <p>I&rsquo;m especially glad to trade notes on AI agency, underspecification, specification gaming, robustness, and long-horizon alignment.</p>
-                <p>I also make time to talk with students trying to break into AI research, especially from Indonesia. A brief email with your background, what you&rsquo;re trying to figure out, and your timeline is the fastest way to start.</p>
+                <p>I&rsquo;m always glad to chat about AI agency, underspecification, specification gaming, robustness, and long-horizon alignment.</p>
+                <p>I&rsquo;m also happy to talk with students trying to get into AI research, especially from Indonesia. A short note with your background, what you&rsquo;re figuring out, and your timeline helps a lot.</p>
             </div>
         </div>
     </section>
