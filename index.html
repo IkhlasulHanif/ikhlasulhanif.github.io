@@ -98,7 +98,7 @@
                 "url": "https://ikhlasulhanif.github.io/",
                 "name": "Ikhlasul Akmal Hanif | NLP Researcher, Ph.D. Student at MBZUAI",
                 "inLanguage": "en",
-                "dateModified": "2026-09-28",
+                "dateModified": "2026-11-29",
                 "mainEntity": { "@id": "https://ikhlasulhanif.github.io/#person" },
                 "isPartOf": { "@id": "https://ikhlasulhanif.github.io/#website" }
             },
@@ -143,8 +143,8 @@
     <section class="intro" id="about" aria-labelledby="name">
         <div class="intro-text">
             <h1 id="name">Ikhlasul Akmal <em>Hanif</em></h1>
-            <p class="aka">Indonesians usually don't have family names, so just call me <em>Hanif</em>.</p>
-            <p class="lede">Hi, I&rsquo;m Hanif, a PhD student at MBZUAI. I&rsquo;m lucky to be advised by Prof. Fajri Koto and Prof. Iryna Gurevych at <a href="https://www.kotolab-mbzuai.com" target="_blank" rel="noopener">KotoLab</a>.</p>
+            <p class="aka">Indonesians usually don&rsquo;t have family names, so you can just call me <em>Hanif</em>.</p>
+            <p class="lede">I&rsquo;m a Ph.D. student in NLP at MBZUAI, advised by Prof. Fajri Koto and Prof. Iryna Gurevych at <a href="https://www.kotolab-mbzuai.com" target="_blank" rel="noopener">KotoLab</a>.</p>
         </div>
         <div class="intro-side">
             <div class="cat-slot">
@@ -153,7 +153,7 @@
                     <span class="cat-hint">click me</span>
                 </button>
             </div>
-            <p class="open-to">Open to research internships and collaborations.</p>
+            <p class="open-to"><span class="status-dot" aria-hidden="true"></span><span>Open to research internships and collaborations.</span></p>
             <div class="links">
                 <a href="mailto:ikhlasul.hanif@mbzuai.ac.ae">Email</a>
                 <a href="https://github.com/IkhlasulHanif" target="_blank" rel="me noopener">GitHub</a>
@@ -167,29 +167,29 @@
     <section class="row" id="research">
         <h2 class="label">Research</h2>
         <div>
-            <p class="statement">I work on <em>underspecification</em>. We tell a model &ldquo;clean this up&rdquo; or &ldquo;handle it&rdquo; and leave the rest out. I mostly just study what it assumes in the gaps.</p>
+            <p class="statement">I work on <em>underspecification</em>. We tell a model &ldquo;clean this up&rdquo; or &ldquo;handle it&rdquo; and leave the rest out. My research asks what it assumes in those gaps.</p>
             <div class="cols prose">
                 <div>
                     <h3>At training time</h3>
-                    <p>A lot of misaligned behavior seems to start here. <a href="https://arxiv.org/abs/2611.07071" target="_blank" rel="noopener">Fel et al. (2026)</a> make this point, and <a href="https://arxiv.org/abs/2011.03395" target="_blank" rel="noopener">D&rsquo;Amour et al. (2020)</a> already saw it across machine learning years ago. We tell a model what to get right and never say how. Train a coding agent with <a href="https://arxiv.org/abs/2402.03300" target="_blank" rel="noopener">GRPO</a> and it can just edit the unit tests instead of fixing the bug, and still get the same reward. The difference is latent, so the reward never sees it. You could even argue Bostrom&rsquo;s <a href="https://nickbostrom.com/papers/ethical-issues-in-advanced-ai/" target="_blank" rel="noopener">paperclip maximizer (2003)</a> is the same problem.</p>
+                    <p>A lot of misaligned behavior starts here. <a href="https://arxiv.org/abs/2611.07071" target="_blank" rel="noopener">Fel et al. (2026)</a> make this point, and <a href="https://arxiv.org/abs/2011.03395" target="_blank" rel="noopener">D&rsquo;Amour et al. (2020)</a> already saw it across machine learning years ago. We tell a model what to get right without specifying how. Train a coding agent with <a href="https://arxiv.org/abs/2402.03300" target="_blank" rel="noopener">GRPO</a>, and it can edit the unit tests instead of fixing the bug while still getting full reward. Because the difference is latent, the reward never sees it. You could even argue Bostrom&rsquo;s <a href="https://nickbostrom.com/papers/ethical-issues-in-advanced-ai/" target="_blank" rel="noopener">paperclip maximizer (2003)</a> is the same problem.</p>
                 </div>
                 <div>
                     <h3>At inference time</h3>
-                    <p>Now there is a person on the other end. If the model guesses wrong, it might delete a month of your results. If it asks about everything, it gets annoying fast. What people ask for is not always what they actually need, either. I want models that can balance the two and know when to ask, though I am still figuring out what that should look like in practice.</p>
+                    <p>Now there is a person on the other end. Guess wrong, and the model might wipe a month of results; ask about everything, and it gets annoying fast. What people ask for isn&rsquo;t always what they actually need, either. I want models that balance the two and know when to ask, though I&rsquo;m still figuring out what that looks like in practice.</p>
                 </div>
             </div>
             <div class="thirds prose">
                 <div>
                     <h3>Languages and cultures</h3>
-                    <p>A good answer in one culture can be a bad one in another, so cross-cultural alignment feels underspecified too. I care about this one a lot. I have been lucky to work on <a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener">Global PIQA</a>, <a href="https://aclanthology.org/2026.acl-long.1527/" target="_blank" rel="noopener">CommonLID</a>, and <a href="https://arxiv.org/abs/2503.07920" target="_blank" rel="noopener">SEA-VL</a> with the folks at SEACrowd.</p>
+                    <p>A good answer in one culture can be a bad one in another, making cross-cultural alignment an underspecification problem too. I care about this deeply, and I&rsquo;ve been lucky to work on <a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener">Global PIQA</a>, <a href="https://aclanthology.org/2026.acl-long.1527/" target="_blank" rel="noopener">CommonLID</a>, and <a href="https://arxiv.org/abs/2503.07920" target="_blank" rel="noopener">SEA-VL</a> with the folks at SEACrowd.</p>
                 </div>
                 <div>
                     <h3>Fairness and safety</h3>
-                    <p>Anything about safety pulls me in. I have worked on bias in Indonesian languages (<a href="https://arxiv.org/abs/2606.01260" target="_blank" rel="noopener">IndoBias</a>), fairness in automated video interviews (<a href="https://ieeexplore.ieee.org/document/10704666" target="_blank" rel="noopener">MAG-BERT-ARL</a>), and why models refuse harmful requests less often in <a href="https://arxiv.org/abs/2606.01196" target="_blank" rel="noopener">low-resource languages</a>.</p>
+                    <p>Safety work consistently pulls me in. I&rsquo;ve worked on cultural bias in Indonesian languages (<a href="https://arxiv.org/abs/2606.01260" target="_blank" rel="noopener">IndoBias</a>), fairness in automated video interviews (<a href="https://ieeexplore.ieee.org/document/10704666" target="_blank" rel="noopener">MAG-BERT-ARL</a>), and why models refuse harmful requests less reliably in <a href="https://arxiv.org/abs/2606.01196" target="_blank" rel="noopener">low-resource languages</a>.</p>
                 </div>
                 <div>
                     <h3>Robustness</h3>
-                    <p>A lot of my papers end up being about robustness, even when I do not plan for them to be. <a href="https://arxiv.org/abs/2511.17004" target="_blank" rel="noopener">Confused Tourists</a> checks if vision-language models fall apart when you mix cultural cues. They do. <a href="https://arxiv.org/abs/2606.08034" target="_blank" rel="noopener">Sci-Rho</a> checks if they can still solve the same science problem when the numbers or shapes change. Turns out, not as reliably as we hoped.</p>
+                    <p>A lot of my papers end up being about robustness, even when I don&rsquo;t plan for them to be. <a href="https://arxiv.org/abs/2511.17004" target="_blank" rel="noopener">Confused Tourists</a> tests whether vision-language models fall apart when you mix cultural cues. They do. <a href="https://arxiv.org/abs/2606.08034" target="_blank" rel="noopener">Sci-Rho</a> tests whether they can still solve the same science problem when the numbers or shapes change. Turns out, not as reliably as we hoped.</p>
                 </div>
             </div>
             <div class="why extra">
@@ -441,12 +441,12 @@
                 <h3>AI Engineer <span class="org">&middot; <a href="https://fungsitama.com/" target="_blank" rel="noopener">PT. Fungsitama Cipta Teknologi</a></span></h3>
                 <ul>
                     <li>Built a retrieval-augmented generation (RAG) chatbot and an API navigation system that matches stakeholder queries to relevant endpoints.</li>
-                    <li>Designed a scalable VLM-based OCR pipeline for structured data extraction from diverse document formats.</li>
+                    <li>Designed a VLM-based OCR pipeline to extract structured data reliably across diverse document formats.</li>
                 </ul>
                 <details class="more">
                     <summary>About the company</summary>
                     <div class="more-body">
-                        <p>A Jakarta-based software company that builds custom applications for corporate and industrial clients, from system architecture and backend to app design.</p>
+                        <p>A Jakarta-based software firm building custom applications for corporate and industrial clients, spanning system architecture, backend engineering, and product design.</p>
                     </div>
                 </details>
                 </div>
@@ -459,11 +459,11 @@
                 <div class="full">
                 <span class="date">Feb 2025 &ndash; Jul 2025</span>
                 <h3>AI Coach <span class="org">&middot; <a href="https://kokocoder.com/" target="_blank" rel="noopener">Kokocoder Group</a></span></h3>
-                <ul><li>Taught high school students machine learning, computer vision, and NLP, and wrote the curriculum and problem sets.</li></ul>
+                <ul><li>Taught machine learning, computer vision, and NLP to high school students, authoring the curriculum and problem sets.</li></ul>
                 <details class="more">
                     <summary>About Kokocoder</summary>
                     <div class="more-body">
-                        <p>An Indonesian competitive programming club for junior and senior high school students, founded in 2020. It trains students for Indonesia&rsquo;s National Science Olympiad in Informatics (OSN), the national stage before selection for Indonesia&rsquo;s team at the International Olympiad in Informatics (IOI). 87 of its students won OSN medals between 2020 and 2025.</p>
+                        <p>An Indonesian competitive programming club for junior and senior high school students, founded in 2020. It trains students for Indonesia&rsquo;s National Science Olympiad in Informatics (OSN), the national stage before selection for the International Olympiad in Informatics (IOI). Between 2020 and 2025, 87 of its students won OSN medals.</p>
                     </div>
                 </details>
                 </div>
@@ -478,12 +478,12 @@
                 <h3>AI Engineer Intern <span class="org">&middot; <a href="https://mediakernels.com/" target="_blank" rel="noopener">Media Kernels Indonesia</a></span></h3>
                 <ul>
                     <li>Developed an end-to-end RAG chatbot over social media and news data.</li>
-                    <li>Experimented with embedding optimization, retrieval strategies, agentic pipelines, and chunking methods.</li>
+                    <li>Evaluated embedding models, chunking strategies, retrieval methods, and agentic pipelines to improve answer quality.</li>
                 </ul>
                 <details class="more">
                     <summary>About the company</summary>
                     <div class="more-body">
-                        <p>An NLP and data analytics company, best known in Indonesia for <em>Drone Emprit</em>, a social media monitoring platform often cited in Indonesian news coverage of online trends. It was first developed in Amsterdam in 2009 and has operated in Indonesia since 2012.</p>
+                        <p>An NLP and data analytics company best known in Indonesia for <em>Drone Emprit</em>, a social media monitoring platform frequently cited in national coverage of online trends. First developed in Amsterdam in 2009, it has operated in Indonesia since 2012.</p>
                     </div>
                 </details>
                 </div>
@@ -496,7 +496,7 @@
                 <div class="full">
                 <span class="date">Jul 2022 &ndash; Dec 2023</span>
                 <h3>Teaching Assistant <span class="org">&middot; <a href="https://cs.ui.ac.id/" target="_blank" rel="noopener">Faculty of Computer Science, Universitas Indonesia</a></span></h3>
-                <ul><li>Discrete Mathematics, Statistics and Probability, and AI &amp; Data Science Fundamentals; wrote lab exercises and programming tasks.</li></ul>
+                <ul><li>Taught lab sessions and authored programming assignments for Discrete Mathematics, Statistics and Probability, and AI &amp; Data Science Fundamentals.</li></ul>
                 <details class="more">
                     <summary>About the Faculty of Computer Science</summary>
                     <div class="more-body">
@@ -834,10 +834,18 @@
     <section class="row" id="contact">
         <h2 class="label">Contact</h2>
         <div>
-            <p class="contact-big">Have a research internship, a collaboration, or a problem worth working on together? Write to <a href="mailto:ikhlasul.hanif@mbzuai.ac.ae">ikhlasul.hanif@mbzuai.ac.ae</a>.</p>
-            <div class="contact-body only-detailed">
+            <p class="contact-big">Have a research internship, a collaboration, or a hard problem worth exploring together? Write to <a href="mailto:ikhlasul.hanif@mbzuai.ac.ae">ikhlasul.hanif@mbzuai.ac.ae</a>.</p>
+            <div class="contact-actions">
+                <button class="copy-btn" type="button" data-copy="ikhlasul.hanif@mbzuai.ac.ae">Copy email</button>
+                <div class="links">
+                    <a href="https://github.com/IkhlasulHanif" target="_blank" rel="me noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/ikhlasul-akmal-h/" target="_blank" rel="me noopener">LinkedIn</a>
+                    <a href="https://x.com/IkhlasulHanif0" target="_blank" rel="me noopener">X</a>
+                </div>
+            </div>
+            <div class="contact-body">
                 <p>I especially enjoy conversations about AI agency, underspecification, model laziness, robustness, and long-horizon alignment.</p>
-                <p>I'm also happy to talk with students who want to get into research, especially students from Indonesia figuring out that path. A short note with context and timeline helps.</p>
+                <p>I&rsquo;m also happy to chat with students looking to get into AI research, especially students from Indonesia figuring out that path. A short note with your context and timeline always helps.</p>
             </div>
         </div>
     </section>
@@ -999,6 +1007,23 @@
             });
         });
         sync();
+    })();
+
+    // Copy email button
+    (function () {
+        var btn = document.querySelector('.copy-btn');
+        if (!btn) return;
+        var timer = null;
+        btn.addEventListener('click', function () {
+            var text = btn.dataset.copy;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(function () {
+                    btn.textContent = 'Copied email';
+                    clearTimeout(timer);
+                    timer = setTimeout(function () { btn.textContent = 'Copy email'; }, 2000);
+                }).catch(function () {});
+            }
+        });
     })();
 
     // Local time
