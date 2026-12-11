@@ -17,6 +17,8 @@
     --accent: #164678;
     --accent-soft: rgba(22, 70, 120, 0.08);
     --accent-line: rgba(22, 70, 120, 0.34);
+    --status: #16a34a;
+    --status-ring: rgba(22, 163, 74, 0.18);
 
     --serif: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;
     --mono: 'IBM Plex Mono', 'SF Mono', ui-monospace, Menlo, monospace;
@@ -49,6 +51,8 @@
         --accent: #7cb4f0;
         --accent-soft: rgba(124, 180, 240, 0.11);
         --accent-line: rgba(124, 180, 240, 0.4);
+        --status: #4ade80;
+        --status-ring: rgba(74, 222, 128, 0.2);
         color-scheme: dark;
     }
 }
@@ -66,6 +70,8 @@
     --accent: #7cb4f0;
     --accent-soft: rgba(124, 180, 240, 0.11);
     --accent-line: rgba(124, 180, 240, 0.4);
+    --status: #4ade80;
+    --status-ring: rgba(74, 222, 128, 0.2);
     color-scheme: dark;
 }
 
@@ -390,11 +396,22 @@ main {
 @keyframes cat-fall { to { transform: translate(var(--dx), calc(100dvh + 240px)) rotate(var(--rot)); } }
 
 .open-to {
-    padding-left: 0.75rem;
-    border-left: 2px solid var(--accent);
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 0.55rem;
     font-size: 0.94rem;
     line-height: 1.45;
     color: var(--ink-soft);
+}
+
+.status-dot {
+    width: 0.48rem;
+    height: 0.48rem;
+    margin-top: 0.44rem;
+    flex: none;
+    border-radius: 50%;
+    background: var(--status);
+    box-shadow: 0 0 0 0.2rem var(--status-ring);
 }
 
 .links {
